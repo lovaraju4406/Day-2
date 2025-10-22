@@ -1,0 +1,133 @@
+/* Modern To-Do List - Glassmorphism UI */
+
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap");
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.container {
+  width: 100%;
+  max-width: 420px;
+  padding: 20px;
+}
+
+.todo-app {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  color: white;
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+.todo-app:hover {
+  transform: translateY(-5px);
+}
+
+h1 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+}
+
+.input-area {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+  padding: 8px;
+}
+
+#taskInput {
+  border: none;
+  background: transparent;
+  color: white;
+  width: 85%;
+  font-size: 1rem;
+  outline: none;
+}
+
+#taskInput::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+#addBtn {
+  background: #00cec9;
+  border: none;
+  color: white;
+  font-size: 1.5rem;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+#addBtn:hover {
+  background: #0984e3;
+  transform: rotate(90deg);
+}
+
+ul {
+  list-style: none;
+  margin-top: 20px;
+  padding: 0;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+li {
+  background: rgba(255, 255, 255, 0.25);
+  margin-bottom: 10px;
+  border-radius: 10px;
+  padding: 12px 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #fff;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+li:hover {
+  background: rgba(255, 255, 255, 0.35);
+  transform: scale(1.02);
+}
+
+li.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.remove-btn {
+  background: transparent;
+  border: none;
+  color: #ff7675;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.remove-btn:hover {
+  color: #d63031;
+}
+
+.footer {
+  margin-top: 15px;
+  font-size: 0.85rem;
+  opacity: 0.8;
+}
